@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N. Muthu Krishnan Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #0d0d0d;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+    .hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #1a1a1d, #0b0b0c);
+  position: relative;
+}
+
+.hero .profile {
+  width: 150px;
+  border-radius: 50%;
+  border: 3px solid #ff4500;
+  box-shadow: 0 0 15px #ff4500;
+}
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #00ffcc;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #cccccc;
+    }
+
+    .kunai {
+      position: absolute;
+      width: 20px;
+      height: 40px;
+      background: url('https://i.ibb.co/6t6T0sQ/kunai.png') no-repeat center center;
+      background-size: contain;
+      top: -50px;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(120vh) rotate(360deg);
+      }
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #00ffcc;
+    }
+
+    ul.skills {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    ul.skills li {
+      background-color: #1a1a1a;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #111;
+      color: #888;
+    }
+
+    a.contact-link {
+      color: #00ffcc;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      section h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section id="home" class="hero">
+    <h1>MUTHU KRISHANAN.N</h1>
+    <img src="profile.jpg" alt="Profile of MUTHU KRISHANAN" class="profile">
+    <h2>BCA Student | Web Developer | Basketball Player</h2>
+    <p>Building on the court, coding on the web, and leveling up through e-sports.</p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>BCA student at Agurchand Manmull Jain College, Class of 2027. Passionate about technology and gaming.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a class="contact-link" href="mailto:24h024@amjaincollege.edu.in">24h024@amjaincollege.edu.in</a></p>
+    <p>Phone: <a class="contact-link" href="tel:+919363428814">+91 9363428814</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 N. Muthu Krishnan. All rights reserved.
+  </footer>
+
+  <script>
+    const numKunai = 15;
+    for (let i = 0; i < numKunai; i++) {
+      const kunai = document.createElement('div');
+      kunai.classList.add('kunai');
+      kunai.style.left = Math.random() * 100 + 'vw';
+      kunai.style.animationDuration = 3 + Math.random() * 5 + 's';
+      document.body.appendChild(kunai);
+    }
+  </script>
+</body>
+</html>
